@@ -6,6 +6,8 @@ Welcome to the `cath-tools-genomescan` wiki. This area will be used to provide e
 
 Thanks very much to [@alexdthomas](https://github.com/alexdthomas) (see [#12](https://github.com/UCLOrengoGroup/cath-tools-genomescan/issues/12)) for this approach to running `cath-genomescan` in parallel.
 
+**Important note**: please do not just use the code below without understanding what it is doing. The following will launch 48 (potentially large) processes concurrently. This may well cause problems if you run it on a machine without enough resources (eg a standard desktop). Please make sure this script makes sense for your own environment.
+
 ---
 
 I was running `cath-genomescan.pl` on all of the genes predicted in my metagenome samples. It was taking quite a while, mostly due to `hmmsearch`, which despite the default behavior to use all available cpus usually only uses a few.  I wanted to figure out how to parallelize it and came up with this strategy. 
