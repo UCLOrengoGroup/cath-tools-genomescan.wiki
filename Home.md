@@ -1,10 +1,10 @@
-Welcome to the `cath-tools-genomescan` wiki. 
+Welcome to the `cath-tools-genomescan` wiki. This area is dedicated for extra help using the tools in this project.
 
-Note: any code quoted in this section is provided with the same [License](https://github.com/UCLOrengoGroup/cath-tools-genomescan/blob/master/LICENSE) as the rest of this project (ie you are welcome to use it for pretty much anything, but you do so at your own risk).
+**Please Note**: any code quoted in this section is provided with the same [License](https://github.com/UCLOrengoGroup/cath-tools-genomescan/blob/master/LICENSE) as the rest of this project (ie you are welcome to use it for pretty much anything, but you do so at your own risk).
 
 ## Running cath-genomescan in parallel
 
-The following contribution comes from @alexdthomas (see #12) and discusses an approach to running `cath-genomescan` in parallel.
+Thanks very much to [@alexdthomas](https://github.com/alexdthomas) (see [#12](https://github.com/UCLOrengoGroup/cath-tools-genomescan/issues/12)) for this approach to running `cath-genomescan` in parallel.
 
 ---
 
