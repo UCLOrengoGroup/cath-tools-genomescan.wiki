@@ -1,4 +1,4 @@
-Welcome to the `cath-tools-genomescan` wiki. This area is dedicated for extra help using the tools in this project.
+Welcome to the `cath-tools-genomescan` wiki. This area will be used to provide extra help to use the tools in this project.
 
 **Please Note**: any code quoted in this section is provided with the same [License](https://github.com/UCLOrengoGroup/cath-tools-genomescan/blob/master/LICENSE) as the rest of this project (ie you are welcome to use it for pretty much anything, but you do so at your own risk).
 
